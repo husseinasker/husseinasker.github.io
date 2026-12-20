@@ -8,7 +8,7 @@
 <script>try{var t=localStorage.getItem('theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500..900;1,500..900&family=Archivo:wght@400..900&family=JetBrains+Mono:wght@400..800&display=swap" rel="stylesheet">
 <style>
 /* ============ TOKENS — pipeline drawing paper edition ============ */
 :root{
@@ -75,7 +75,7 @@ body{
   background-size:28px 28px, 28px 28px, 140px 140px, 140px 140px;
   background-attachment:fixed;
   color:var(--text);
-  font-family:'IBM Plex Sans','Segoe UI',system-ui,sans-serif;
+  font-family:'Archivo','Segoe UI',system-ui,sans-serif;
   line-height:1.6; overflow-x:hidden;
 }
 body::before{
@@ -105,13 +105,13 @@ section{ padding:5rem 2rem; }
 .container{ max-width:1150px; margin:0 auto; }
 .section-label{
   display:flex; align-items:center; gap:0.9rem;
-  font-family:'IBM Plex Mono',monospace; font-size:0.72rem; color:var(--muted);
+  font-family:'JetBrains Mono',monospace; font-size:0.72rem; color:var(--muted);
   letter-spacing:0.18em; text-transform:uppercase; margin-bottom:0.5rem;
 }
 .section-label::after{ content:''; flex:1; height:1px; background:var(--hairline); }
 .section-title{
-  font-family:'Fraunces',Georgia,serif; font-size:clamp(1.7rem,3.4vw,2.3rem);
-  font-weight:550; letter-spacing:-0.01em; margin-bottom:3rem; color:var(--ink);
+  font-family:'Playfair Display',Georgia,serif; font-size:clamp(1.7rem,3.4vw,2.3rem);
+  font-weight:800; letter-spacing:-0.01em; margin-bottom:3rem; color:var(--ink);
 }
 .section-title span{ font-style:italic; color:var(--purple); }
 
@@ -123,17 +123,17 @@ nav{
   backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px);
   border-bottom:1px solid var(--hairline);
 }
-.nav-logo{ font-family:'Fraunces',Georgia,serif; font-style:italic; font-weight:600; font-size:1.05rem; color:var(--ink); text-decoration:none; }
+.nav-logo{ font-family:'Playfair Display',Georgia,serif; font-style:italic; font-weight:800; font-size:1.1rem; color:var(--ink); text-decoration:none; }
 .nav-links{ display:flex; align-items:center; gap:0.2rem; }
 .nav-links a{
   padding:0.45rem 0.85rem; border-radius:2px; color:var(--muted); text-decoration:none;
-  font-family:'IBM Plex Mono',monospace; font-size:0.72rem; letter-spacing:0.14em; text-transform:uppercase;
+  font-family:'JetBrains Mono',monospace; font-size:0.72rem; letter-spacing:0.14em; text-transform:uppercase;
 }
 .nav-links a:hover, .nav-links a.active{ color:var(--ink); }
 .theme-toggle{
   margin-left:0.6rem; background:transparent; border:1px solid var(--border2); border-radius:2px;
   color:var(--muted); cursor:pointer; padding:0.35rem 0.6rem;
-  font-family:'IBM Plex Mono',monospace; font-size:0.72rem; letter-spacing:0.1em;
+  font-family:'JetBrains Mono',monospace; font-size:0.72rem; letter-spacing:0.1em;
   transition:border-color .15s ease, color .15s ease;
 }
 .theme-toggle:hover{ border-color:var(--ink); color:var(--ink); }
@@ -147,23 +147,23 @@ nav{
 .hero{ padding:9.5rem 2rem 4.5rem; }
 .hero-grid{ display:grid; grid-template-columns:1.15fr 0.85fr; gap:3rem; align-items:start; }
 .hero-kicker{
-  font-family:'IBM Plex Mono',monospace; font-size:0.72rem; letter-spacing:0.2em; text-transform:uppercase;
+  font-family:'JetBrains Mono',monospace; font-size:0.72rem; letter-spacing:0.2em; text-transform:uppercase;
   color:var(--muted); margin-bottom:1.1rem;
 }
-.hero-kicker b{ color:var(--accent); font-weight:600; }
+.hero-kicker b{ color:var(--accent); font-weight:700; }
 .hero h1{
-  font-family:'Fraunces',Georgia,serif; font-size:clamp(2.8rem,6vw,4.7rem);
-  font-weight:560; line-height:1.02; letter-spacing:-0.02em; color:var(--ink); margin-bottom:1.2rem;
+  font-family:'Playfair Display',Georgia,serif; font-size:clamp(2.8rem,6vw,4.7rem);
+  font-weight:800; line-height:1.02; letter-spacing:-0.02em; color:var(--ink); margin-bottom:1.2rem;
 }
 .hero h1 .accent{ font-style:italic; color:var(--purple); }
-.hero-sub{ font-size:1.02rem; color:var(--muted); max-width:34rem; margin-bottom:1.6rem; }
+.hero-sub{ font-size:1.02rem; font-weight:500; color:var(--muted); max-width:34rem; margin-bottom:1.6rem; }
 .hero-tags{ display:flex; flex-wrap:wrap; gap:0.5rem; margin-bottom:2rem; }
 .hero-ctas{ display:flex; gap:0.8rem; flex-wrap:wrap; }
 
 /* drawing title block */
 .titleblock{
   background:var(--t-card); border:1px solid var(--border2); border-radius:4px;
-  font-family:'IBM Plex Mono',monospace; font-size:0.68rem; letter-spacing:0.08em;
+  font-family:'JetBrains Mono',monospace; font-size:0.68rem; letter-spacing:0.08em;
   box-shadow:4px 4px 0 var(--shadow-print);
 }
 .titleblock .tb-head{
@@ -181,27 +181,28 @@ nav{
 
 /* ============ BUTTONS ============ */
 .btn{
-  display:inline-flex; align-items:center; gap:0.55rem; padding:0.75rem 1.4rem; border-radius:2px;
-  font-family:'IBM Plex Sans',system-ui,sans-serif; font-size:0.85rem; font-weight:600;
-  text-decoration:none; cursor:pointer; border:1px solid var(--ink);
+  display:inline-flex; align-items:center; gap:0.6rem; padding:0.9rem 1.7rem; border-radius:2px;
+  font-family:'Archivo',system-ui,sans-serif; font-size:0.82rem; font-weight:800;
+  letter-spacing:0.09em; text-transform:uppercase;
+  text-decoration:none; cursor:pointer; border:2px solid var(--ink);
   transition:transform .15s ease, box-shadow .15s ease, background .15s ease, color .15s ease, border-color .15s ease;
 }
-.btn-primary{ background:var(--ink); color:var(--paper); box-shadow:3px 3px 0 var(--shadow-ink); }
-.btn-primary:hover{ transform:translate(-1px,-1px); box-shadow:4px 4px 0 var(--shadow-ink-hover); }
-.btn-primary:active{ transform:translate(1px,1px); box-shadow:1px 1px 0 var(--shadow-ink); }
-.btn-ghost{ background:transparent; color:var(--ink); border-color:var(--border2); }
-.btn-ghost:hover{ border-color:var(--ink); transform:translate(-1px,-1px); box-shadow:4px 4px 0 var(--shadow-soft); }
-.btn-ghost:active{ transform:translate(1px,1px); box-shadow:1px 1px 0 var(--shadow-soft); }
+.btn-primary{ background:var(--accent); color:var(--paper); box-shadow:5px 5px 0 var(--shadow-ink); }
+.btn-primary:hover{ transform:translate(-2px,-2px); box-shadow:7px 7px 0 var(--shadow-ink-hover); }
+.btn-primary:active{ transform:translate(2px,2px); box-shadow:1px 1px 0 var(--shadow-ink); }
+.btn-ghost{ background:transparent; color:var(--ink); border-color:var(--ink); box-shadow:5px 5px 0 var(--shadow-print); }
+.btn-ghost:hover{ border-color:var(--ink); transform:translate(-2px,-2px); box-shadow:7px 7px 0 var(--shadow-soft); background:var(--tint-ink); }
+.btn-ghost:active{ transform:translate(2px,2px); box-shadow:1px 1px 0 var(--shadow-soft); }
 
 /* ============ STATS BAND — editorial, no cards ============ */
 .stats-bar{ display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:0; border-top:1px solid var(--border2); border-bottom:1px solid var(--border2); }
 .stat-card{ padding:1.4rem 1.2rem; text-align:left; border-left:1px solid var(--hairline); }
 .stat-card:first-child{ border-left:none; }
-.stat-number{ font-family:'Fraunces',Georgia,serif; font-size:2.3rem; font-weight:600; color:var(--ink); line-height:1.1; }
-.stat-label{ font-family:'IBM Plex Mono',monospace; font-size:0.66rem; color:var(--muted); margin-top:0.45rem; letter-spacing:0.1em; text-transform:uppercase; }
+.stat-number{ font-family:'Playfair Display',Georgia,serif; font-size:2.4rem; font-weight:800; color:var(--ink); line-height:1.1; }
+.stat-label{ font-family:'JetBrains Mono',monospace; font-size:0.66rem; color:var(--muted); margin-top:0.45rem; letter-spacing:0.1em; text-transform:uppercase; }
 
 /* ============ TIMELINE ============ */
-.legend{ display:flex; flex-wrap:wrap; gap:1.4rem; margin-bottom:2.4rem; font-family:'IBM Plex Mono',monospace; font-size:0.66rem; letter-spacing:0.12em; text-transform:uppercase; color:var(--muted); }
+.legend{ display:flex; flex-wrap:wrap; gap:1.4rem; margin-bottom:2.4rem; font-family:'JetBrains Mono',monospace; font-size:0.66rem; letter-spacing:0.12em; text-transform:uppercase; color:var(--muted); }
 .legend span{ display:inline-flex; align-items:center; gap:0.5rem; }
 .swatch{ width:9px; height:9px; border-radius:1px; display:inline-block; }
 .sw-blue{ background:var(--accent); } .sw-red{ background:var(--red); } .sw-amber{ background:var(--amber); }
@@ -216,9 +217,9 @@ nav{
 .tl-item.t-red::before{ background:var(--red); }
 .tl-item.t-amber::before{ background:var(--amber); }
 .tl-top{ display:flex; justify-content:space-between; gap:1rem; align-items:baseline; flex-wrap:wrap; }
-.tl-company{ font-family:'IBM Plex Mono',monospace; font-size:0.7rem; color:var(--muted); text-transform:uppercase; letter-spacing:0.14em; }
-.tl-date{ font-size:0.78rem; color:var(--muted); font-family:'IBM Plex Mono',monospace; white-space:nowrap; }
-.tl-role{ font-weight:700; font-size:1.05rem; color:var(--ink); margin:0.25rem 0 0.15rem; }
+.tl-company{ font-family:'JetBrains Mono',monospace; font-size:0.7rem; color:var(--muted); text-transform:uppercase; letter-spacing:0.14em; }
+.tl-date{ font-size:0.78rem; color:var(--muted); font-family:'JetBrains Mono',monospace; white-space:nowrap; }
+.tl-role{ font-weight:800; font-size:1.05rem; color:var(--ink); margin:0.25rem 0 0.15rem; }
 .tl-proj{ font-size:0.85rem; color:var(--muted); margin-bottom:0.55rem; }
 .tl-proj em{ color:var(--ink); font-style:normal; font-weight:600; }
 .tl-item ul{ list-style:none; margin-top:0.3rem; }
@@ -226,7 +227,7 @@ nav{
 .tl-item li::before{ content:''; position:absolute; left:0; top:0.62em; width:5px; height:1px; background:var(--border2); }
 .cat-badge{
   display:inline-block; margin-left:0.6rem; vertical-align:2px;
-  font-family:'IBM Plex Mono',monospace; font-size:0.58rem; letter-spacing:0.14em; text-transform:uppercase;
+  font-family:'JetBrains Mono',monospace; font-size:0.58rem; letter-spacing:0.14em; text-transform:uppercase;
   border-radius:2px; padding:0.12rem 0.5rem;
 }
 .cat-pipe{ background:var(--tint-blue); border:1px solid var(--tint-blue-strong); color:var(--accent); }
@@ -241,11 +242,11 @@ nav{
 }
 .card:hover{ transform:translate(-1px,-2px); border-color:var(--border2); box-shadow:4px 4px 0 var(--shadow-print); }
 .card.feat{ border-left:3px solid var(--ink); }
-.card h3{ font-family:'Fraunces',Georgia,serif; font-size:1.08rem; font-weight:600; color:var(--ink); margin-bottom:0.35rem; }
-.card .c-meta{ font-family:'IBM Plex Mono',monospace; font-size:0.64rem; letter-spacing:0.12em; text-transform:uppercase; color:var(--muted); margin-bottom:0.7rem; }
+.card h3{ font-family:'Playfair Display',Georgia,serif; font-size:1.12rem; font-weight:800; color:var(--ink); margin-bottom:0.35rem; }
+.card .c-meta{ font-family:'JetBrains Mono',monospace; font-size:0.64rem; letter-spacing:0.12em; text-transform:uppercase; color:var(--muted); margin-bottom:0.7rem; }
 .card p{ font-size:0.87rem; color:var(--text); }
 .cert-stamp{
-  position:absolute; top:1rem; right:1rem; font-family:'IBM Plex Mono',monospace; font-size:0.56rem;
+  position:absolute; top:1rem; right:1rem; font-family:'JetBrains Mono',monospace; font-size:0.56rem;
   letter-spacing:0.16em; text-transform:uppercase; color:var(--green);
   border:1px solid var(--tint-green-strong); background:var(--tint-green); border-radius:2px; padding:0.15rem 0.5rem;
 }
@@ -253,7 +254,7 @@ nav{
 /* ============ SKILLS ============ */
 .skill-cols{ display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:2.4rem; }
 .skill-cols h3{
-  font-family:'IBM Plex Mono',monospace; font-size:0.7rem; letter-spacing:0.18em; text-transform:uppercase;
+  font-family:'JetBrains Mono',monospace; font-size:0.7rem; letter-spacing:0.18em; text-transform:uppercase;
   color:var(--muted); margin-bottom:1rem;
 }
 .skill-cols ul{ list-style:none; }
@@ -268,20 +269,20 @@ nav{
 .term-bar{ display:flex; align-items:center; gap:0.45rem; padding:0.6rem 0.9rem; background:var(--term-bar); border-bottom:1px solid rgba(232,226,214,0.12); }
 .term-dot{ width:11px; height:11px; border-radius:50%; }
 .term-dot.red{ background:#ff5f57; } .term-dot.yellow{ background:#febc2e; } .term-dot.green{ background:#28c840; }
-.term-title{ margin-left:0.6rem; font-family:'IBM Plex Mono',monospace; font-size:0.66rem; color:#a89f8f; letter-spacing:0.1em; }
-.term-body{ font-family:'IBM Plex Mono',monospace; font-size:0.78rem; line-height:1.75; padding:1rem 1.1rem; color:#c9c2b2; white-space:pre; overflow-x:auto; }
+.term-title{ margin-left:0.6rem; font-family:'JetBrains Mono',monospace; font-size:0.66rem; color:#a89f8f; letter-spacing:0.1em; }
+.term-body{ font-family:'JetBrains Mono',monospace; font-size:0.78rem; line-height:1.75; padding:1rem 1.1rem; color:#c9c2b2; white-space:pre; overflow-x:auto; }
 .term-body .p{ color:#d9a05b; } .term-body .ok{ color:#6fbf8f; } .term-body .path{ color:#85a3e8; } .term-body .out{ color:#a89f8f; }
 .term-cursor{ display:inline-block; width:7px; height:1em; background:#7da87b; vertical-align:text-bottom; animation:blink 1s step-end infinite; }
 @keyframes blink{ 0%,100%{opacity:1} 50%{opacity:0} }
-.term-tmux{ display:flex; border-top:1px solid rgba(232,226,214,0.12); font-family:'IBM Plex Mono',monospace; font-size:0.64rem; background:#10100d; color:#a89f8f; }
+.term-tmux{ display:flex; border-top:1px solid rgba(232,226,214,0.12); font-family:'JetBrains Mono',monospace; font-size:0.64rem; background:#10100d; color:#a89f8f; }
 .term-tmux .seg{ padding:0.32rem 0.6rem; }
 .term-tmux .seg-index{ background:#6fbf8f; color:#10100d; font-weight:700; }
 
 /* ============ CONTACT ============ */
 .contact-band{ border:1px solid var(--border2); border-radius:4px; background:var(--t-card); padding:2.2rem; display:grid; grid-template-columns:1.2fr 0.8fr; gap:2.5rem; box-shadow:4px 4px 0 var(--shadow-print); }
-.contact-band h3{ font-family:'Fraunces',Georgia,serif; font-size:1.5rem; font-weight:560; color:var(--ink); margin-bottom:0.6rem; }
+.contact-band h3{ font-family:'Playfair Display',Georgia,serif; font-size:1.55rem; font-weight:800; color:var(--ink); margin-bottom:0.6rem; }
 .contact-band h3 span{ font-style:italic; color:var(--purple); }
-.contact-list{ list-style:none; font-family:'IBM Plex Mono',monospace; font-size:0.78rem; }
+.contact-list{ list-style:none; font-family:'JetBrains Mono',monospace; font-size:0.78rem; }
 .contact-list li{ padding:0.55rem 0; border-bottom:1px solid var(--hairline); display:flex; gap:0.8rem; align-items:baseline; }
 .contact-list li:last-child{ border-bottom:none; }
 .contact-list .ck{ color:var(--muted); text-transform:uppercase; font-size:0.6rem; letter-spacing:0.16em; width:5.4rem; flex:none; }
@@ -289,7 +290,7 @@ nav{
 .contact-list a:hover{ text-decoration:underline; }
 
 /* ============ FOOTER + MARGINALIA ============ */
-footer{ border-top:1px solid var(--hairline); padding:2rem; text-align:center; color:var(--muted); font-size:0.78rem; font-family:'IBM Plex Mono',monospace; letter-spacing:0.06em; }
+footer{ border-top:1px solid var(--hairline); padding:2rem; text-align:center; color:var(--muted); font-size:0.78rem; font-family:'JetBrains Mono',monospace; letter-spacing:0.06em; }
 /* ============ FLOW SWEEP — the ONE signature motion (pipeline flow band) ============ */
 .bg-sweep{ position:fixed; inset:0; z-index:60; pointer-events:none; overflow:hidden; }
 .bg-sweep::before{
@@ -362,10 +363,10 @@ footer{ border-top:1px solid var(--hairline); padding:2rem; text-align:center; c
       <h1>Hussein Askar<br><span class="accent">Hayder</span></h1>
       <p class="hero-sub">Mechanical construction engineer — welding engineering specialist. Nine years and counting on storage tanks, piping, pipelines and static &amp; rotating equipment across Iraq's oil &amp; gas fields — from API 650 tank farms at Karbala Refinery to EPC flow lines in the Artawi field.</p>
       <div class="hero-tags">
-        <span class="tag tag-live" style="display:inline-flex;align-items:center;gap:.4rem;border-radius:2px;padding:.3rem .8rem;font-family:'IBM Plex Mono',monospace;font-size:.68rem;font-weight:500;letter-spacing:.12em;text-transform:uppercase;background:var(--tint-green);border:1px solid var(--tint-green-strong);color:var(--green);">PMP® — PMI</span>
-        <span style="display:inline-flex;align-items:center;gap:.4rem;border-radius:2px;padding:.3rem .8rem;font-family:'IBM Plex Mono',monospace;font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;border:1px solid var(--border2);color:var(--muted);">ASNT LEVEL II — VT · RT</span>
-        <span style="display:inline-flex;align-items:center;gap:.4rem;border-radius:2px;padding:.3rem .8rem;font-family:'IBM Plex Mono',monospace;font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;border:1px solid var(--border2);color:var(--muted);">CAT4 &amp; GENNY4</span>
-        <span style="display:inline-flex;align-items:center;gap:.4rem;border-radius:2px;padding:.3rem .8rem;font-family:'IBM Plex Mono',monospace;font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;border:1px solid var(--border2);color:var(--muted);">API 650 · ASME · AWS</span>
+        <span class="tag tag-live" style="display:inline-flex;align-items:center;gap:.4rem;border-radius:2px;padding:.3rem .8rem;font-family:'JetBrains Mono',monospace;font-size:.68rem;font-weight:500;letter-spacing:.12em;text-transform:uppercase;background:var(--tint-green);border:1px solid var(--tint-green-strong);color:var(--green);">PMP® — PMI</span>
+        <span style="display:inline-flex;align-items:center;gap:.4rem;border-radius:2px;padding:.3rem .8rem;font-family:'JetBrains Mono',monospace;font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;border:1px solid var(--border2);color:var(--muted);">ASNT LEVEL II — VT · RT</span>
+        <span style="display:inline-flex;align-items:center;gap:.4rem;border-radius:2px;padding:.3rem .8rem;font-family:'JetBrains Mono',monospace;font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;border:1px solid var(--border2);color:var(--muted);">CAT4 &amp; GENNY4</span>
+        <span style="display:inline-flex;align-items:center;gap:.4rem;border-radius:2px;padding:.3rem .8rem;font-family:'JetBrains Mono',monospace;font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;border:1px solid var(--border2);color:var(--muted);">API 650 · ASME · AWS</span>
       </div>
       <div class="hero-ctas">
         <a class="btn btn-primary" href="#experience">Read the weld log</a>
