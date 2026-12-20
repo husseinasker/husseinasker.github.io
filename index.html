@@ -290,12 +290,14 @@ nav{
 
 /* ============ FOOTER + MARGINALIA ============ */
 footer{ border-top:1px solid var(--hairline); padding:2rem; text-align:center; color:var(--muted); font-size:0.78rem; font-family:'IBM Plex Mono',monospace; letter-spacing:0.06em; }
-.marginalia{
-  display:none; position:fixed; right:0.8rem; top:8rem; width:9.5rem; z-index:5; pointer-events:none;
-  font-family:'IBM Plex Mono',monospace; font-size:0.66rem; line-height:2; color:var(--muted); opacity:0.7;
-  text-align:right; letter-spacing:0.08em;
+/* ============ FLOW SWEEP — the ONE signature motion (pipeline flow band) ============ */
+.bg-sweep{ position:fixed; inset:0; z-index:60; pointer-events:none; overflow:hidden; }
+.bg-sweep::before{
+  content:''; position:absolute; left:0; right:0; top:0; height:170px;
+  background:linear-gradient(to bottom, transparent 0%, var(--flow) 42%, var(--flow-line) 50%, var(--flow) 58%, transparent 100%);
+  animation:sweep 18s linear infinite;
 }
-@media(min-width:1440px){ .marginalia{ display:block; } }
+@keyframes sweep{ from{ transform:translateY(-180px); } to{ transform:translateY(100vh); } }
 
 /* ============ REVEAL ============ */
 .reveal{ opacity:0; transform:translateY(16px); transition:opacity .6s ease, transform .6s ease; }
@@ -329,6 +331,7 @@ footer{ border-top:1px solid var(--hairline); padding:2rem; text-align:center; c
 @media(prefers-reduced-motion:reduce){
   *,*::before,*::after{ animation-duration:.01ms !important; animation-iteration-count:1 !important; transition-duration:.01ms !important; scroll-behavior:auto !important; }
   .bg-pipe{ animation:none; }
+  .bg-sweep{ display:none; }
   .reveal{ opacity:1; transform:none; }
 }
 </style>
@@ -338,16 +341,7 @@ footer{ border-top:1px solid var(--hairline); padding:2rem; text-align:center; c
 <!-- watermark: pipeline site photo (drifts slowly) -->
 <div class="bg-pipe" aria-hidden="true"></div>
 
-<aside class="marginalia" aria-hidden="true">
-LINE NO. HD-26-AG-0018-CS<br>
-SHEET 1 OF 1 — REV. D<br>
-WPS: SMAW / GTAW<br>
-PWHT: N/A — CS<br>
-RT: 5% RANDOM<br>
-MAOP: AS PER DS<br>
-GRID: 1:100<br>
-DATUM: +0.00 GF
-</aside>
+<div class="bg-sweep" aria-hidden="true"></div>
 
 <nav>
   <a class="nav-logo" href="#top">H. Askar</a>
@@ -364,7 +358,7 @@ DATUM: +0.00 GF
 <header class="hero" id="top">
   <div class="container hero-grid">
     <div class="reveal visible">
-      <div class="hero-kicker">FIELD DOSSIER — REV. D · OIL &amp; GAS CONSTRUCTION · <b>LINE Nº HA-95-1995-08-19</b></div>
+      <div class="hero-kicker">OIL &amp; GAS CONSTRUCTION — <b>MECHANICAL · PIPING · PIPELINES</b></div>
       <h1>Hussein Askar<br><span class="accent">Hayder</span></h1>
       <p class="hero-sub">Mechanical construction engineer — welding engineering specialist. Nine years and counting on storage tanks, piping, pipelines and static &amp; rotating equipment across Iraq's oil &amp; gas fields — from API 650 tank farms at Karbala Refinery to EPC flow lines in the Artawi field.</p>
       <div class="hero-tags">
@@ -627,7 +621,7 @@ WJ-0156  10" CS STD     BUTT    VT-ONLY        <span class="ok">ACCEPTED</span><
 </section>
 
 <footer>
-  FIELD DOSSIER — HUSSEIN ASKAR HAYDER · REV. D · DEC 2026 · SHEET 1 OF 1 · ALL WELDS ACCEPTED
+  © 2026 HUSSEIN ASKAR HAYDER — MECHANICAL &amp; PIPELINE CONSTRUCTION ENGINEER · IRAQ
 </footer>
 
 <script>
